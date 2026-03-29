@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вхід | bookstore</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <main class="main-content">
+        <section class="auth-card">
+            <h1>Авторизація</h1>
+            <form action="index.html">
+                <div class="form-group">
+                    <label>Логін</label>
+                    <input type="text" name="login" required>
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" name="password" required>
+                </div>
+                <button type="submit" class="btn-primary">Увійти</button>
+            </form>
+            <div class="text-center" style="margin-top: 20px;">
+                <p>Немає акаунта?</p>
+                <a href="register.html" class="btn-outline">Зареєструватися</a>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>
